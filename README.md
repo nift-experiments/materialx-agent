@@ -101,3 +101,10 @@ Round 5 closes correctness gaps, implements faithful OpenUSD pre-rendering and s
 - Final v4.25 paired medians for this variant: `{"prepared": 0.27, "noop": 0.09, "edit": 0.39}` (raw samples/CIs/RSS in `benchmarks/round5-results.json`; summary in `benchmarks/round5-summary.json`).
 - Complete cold with API JSON retained 3.82 s; prepared 0.235–0.27 s; no-op 0.09 s; edit 0.38–0.39 s.
 - Round 1–4 history preserved via tags `round1`, `round2`, `round3`, `round4`.
+
+## Round 5.1 — Final certification and closure
+
+- Corrected benchmark harness: output HTML, Nift publication state and search index removed before every prepared-input observation; rebuilt-page counts verified for every observation; settled no-change required zero rebuilt pages; ABBA 10-repetition ordering with high-resolution monotonic timing.
+- Certified v4.25.0 medians for this variant: `{"prepared": 0.5897, "noop": 0.0994, "edit": 0.3944}` (raw samples, 95% CIs, RSS and rebuilt counts in `benchmarks/round51-bench.json`).
+- Round 5 mixed-state prepared-input values are withdrawn; historical evidence remains available in repository history/tags.
+- Round 5.1 uses ordinary commits; tags `round1`–`round5` preserve prior revisions.
