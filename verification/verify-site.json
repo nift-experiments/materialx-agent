@@ -1,0 +1,26 @@
+{
+  "project": "materialx",
+  "variant": "agent",
+  "stats": {
+    "expected_routes": 6,
+    "produced_root_routes": 6,
+    "missing_routes": 0,
+    "extra_documentation_routes": 0,
+    "content_mismatches": 0,
+    "link_audit": {
+      "links_checked": 7253,
+      "anchors_checked": 74,
+      "missing_targets": 0,
+      "issues_count": 0,
+      "issues_sample": []
+    },
+    "extra_docs_routes": 13,
+    "search_docs": 351,
+    "search_index_bytes": 335884,
+    "issues_count": 0,
+    "issues_sample": [],
+    "seconds": 4.003
+  },
+  "issues_count": 0,
+  "issues": []
+}

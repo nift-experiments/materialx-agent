@@ -1,0 +1,77 @@
+$[mp := "generated/routes/" + page.name + ".json"]$[d := inject(mp)]<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.title)] · MaterialX</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<meta name="generator" content="Nift">
+<link rel="icon" href="/faviconMX.ico">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>(()=>{try{const t=localStorage.getItem('theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="topbar">
+  <button class="icon-btn nav-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+  <a class="brand" href="/index.html"><strong>MaterialX</strong><span>Open standard for look development</span></a>
+  <nav class="top-links" aria-label="Site">
+    <a href="/Specification.html">Specification</a>
+    <a href="/DeveloperReference.html">Developer Reference</a>
+    <a href="/Tools.html">Tools</a>
+    <a href="/Contributing.html">Contributing</a>
+    <a href="/ThirdPartySupport.html">Support</a>
+    <a href="/docs/api/index.html">C++ API</a>
+    <a href="https://github.com/AcademySoftwareFoundation/MaterialX" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </nav>
+  <div class="top-actions"><button class="icon-btn search-open" type="button" aria-haspopup="dialog" aria-controls="search-dialog">Search <kbd>/</kbd></button><button class="icon-btn theme-toggle" type="button" aria-label="Toggle colour theme">◐</button></div>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Documentation navigation">
+    <nav>
+      <p class="nav-caption">Documentation</p>
+      <ul class="menu">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/Specification.html">MaterialX Specification</a></li>
+        <li><a href="/DeveloperReference.html">Developer Reference</a></li>
+        <li><a href="/Tools.html">Rendering and Tools</a></li>
+        <li><a href="/ThirdPartySupport.html">Third-Party Support</a></li>
+        <li><a href="/Contributing.html">Contributing</a></li>
+        <li><a href="/docs/api/index.html">C++ API Reference</a></li>
+      </ul>
+      <p class="nav-caption">Specification Documents</p>
+      <ul class="menu">
+        <li><a href="/documents/Specification/index.html">Overview</a></li>
+        <li><a href="/documents/Specification/MaterialX.Specification.html">Core Specification</a></li>
+        <li><a href="/documents/Specification/MaterialX.StandardNodes.html">Standard Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.PBRSpec.html">PBR Shading Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.NPRSpec.html">NPR Shading Nodes</a></li>
+        <li><a href="/documents/Specification/MaterialX.GeomExts.html">Geometry Extensions</a></li>
+        <li><a href="/documents/Specification/MaterialX.Supplement.html">Supplemental Notes</a></li>
+        <li><a href="/documents/Specification/MaterialX.Proposals.html">Proposals</a></li>
+      </ul>
+      <p class="nav-caption">Developer Guides</p>
+      <ul class="menu">
+        <li><a href="/documents/DeveloperGuide/MainPage.html">Developer Guide Overview</a></li>
+        <li><a href="/documents/DeveloperGuide/ShaderGeneration.html">Shader Generation</a></li>
+        <li><a href="/documents/DeveloperGuide/Viewer.html">Viewer</a></li>
+        <li><a href="/documents/DeveloperGuide/GraphEditor.html">Graph Editor</a></li>
+        <li><a href="/documents/DeveloperGuide/Versioning.html">Versioning</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main id="main" class="main">
+    <article class="prose">
+@if(d.heading){<h1>$[html_escape(d.heading)]</h1>}
+$[d.body]
+    </article>
+@if(d.toc && d.toc.size() > 0){    <aside class="page-toc" aria-label="On this page"><p class="toc-title">On this page</p>@for(h : d.toc){<a href="#$[attr_escape(h.id)]">$[html_escape(h.text)]</a>}</aside>}
+    <footer class="doc-footer"><p>MaterialX documentation · Apache-2.0 · <a href="https://github.com/AcademySoftwareFoundation/MaterialX">source</a> · experimental Nift migration. C++ API extracted with Doxygen.</p></footer>
+  </main>
+</div>
+<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title"><div class="search-panel"><div class="search-head"><h2 id="search-title">Search MaterialX</h2><button class="icon-btn search-close" type="button" aria-label="Close search">×</button></div><input id="search-input" class="search-input" type="search" placeholder="Type to search..." autocomplete="off" aria-label="Search documentation"><div id="search-results" class="search-results" role="listbox"></div><p id="search-status" class="search-status" aria-live="polite"></p></div></dialog>
+<script src="/assets/site.js" defer></script>
+<div hidden aria-hidden="true">@content</div>
+</body>
+</html>
