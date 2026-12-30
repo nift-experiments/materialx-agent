@@ -1,0 +1,98 @@
+{
+  "project": "materialx",
+  "variant": "agent",
+  "clean_issues_before": 0,
+  "negative_controls": [
+    {
+      "control": "broken_internal_link",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_link_target"
+      ],
+      "sample": [
+        {
+          "type": "missing_link_target",
+          "page": "Specification.html",
+          "href": "__definitely_missing_page__.html"
+        }
+      ]
+    },
+    {
+      "control": "broken_anchor",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "Specification.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    },
+    {
+      "control": "missing_page",
+      "detected": true,
+      "issues_count": 21,
+      "issue_types": [
+        "missing_link_target",
+        "missing_routes"
+      ],
+      "sample": [
+        {
+          "type": "missing_routes",
+          "count": 1,
+          "sample": [
+            "Specification.html"
+          ]
+        },
+        {
+          "type": "missing_link_target",
+          "page": "Contributing.html",
+          "href": "/Specification.html"
+        }
+      ]
+    },
+    {
+      "control": "missing_search_entry",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "search_index_missing_entries"
+      ],
+      "sample": [
+        {
+          "type": "search_index_missing_entries",
+          "count": 1,
+          "sample": [
+            "/Contributing.html"
+          ]
+        }
+      ]
+    },
+    {
+      "control": "missing_documentation_page",
+      "detected": true,
+      "issues_count": 20,
+      "issue_types": [
+        "missing_link_target"
+      ],
+      "sample": [
+        {
+          "type": "missing_link_target",
+          "page": "Contributing.html",
+          "href": "/documents/Specification/MaterialX.Specification.html"
+        },
+        {
+          "type": "missing_link_target",
+          "page": "ThirdPartySupport.html",
+          "href": "/documents/Specification/MaterialX.Specification.html"
+        }
+      ]
+    }
+  ],
+  "clean_after": true
+}

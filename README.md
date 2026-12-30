@@ -1,0 +1,103 @@
+# MaterialX — agent-optimised Nift migration (Round 2)
+
+**Operation Imagineering · unofficial Nift Labs experiment · Nift v4.24.0**  
+Not affiliated with, authorised by, sponsored by or endorsed by MaterialX or any related company or foundation.
+
+## Pinned inputs and licences
+
+- Upstream: https://github.com/AcademySoftwareFoundation/MaterialX @ `670d0928feb760bdc7c52f86690aa0837afe35cd` (MaterialX 1.39.6 API release; website source @ db968d53)
+- Stack: Eleventy website + Doxygen C++ API + Markdown specifications
+- Licences: Apache-2.0 library/docs; CC-BY-4.0 website; experiment tooling Apache-2.0
+- See `ATTRIBUTION.md`, `upstream-provenance.json`, `LICENSE` and (for Disney) `CONTENT-NOT-PUBLISHED.md`.
+
+## Architecture (agent-optimised)
+
+Same source-native guide/spec and Doxygen XML pipeline rendered by lightweight guide/API templates and ~4 KB vanilla JS/search controller.
+
+Pipeline: **Direct website source + Markdown docs conversion + validated Doxygen XML API extraction -> incremental per-document/per-compound contexts and search -> Nift incremental publication**
+
+Nift v4.24.0 remains the publication/dependency layer; no Nift core modifications were made. Round 1 commits and historical benchmark/verification results remain in git history and the campaign report.
+
+## Round 2 changes
+
+- Incremental preparation: only changed guides/docs/API records and search entries are processed; unchanged PDFs/images are never re-read; deletion removes obsolete route/output/search entries.
+- Prepared-input full publication ~0.36–0.40 s; settled no-change ~0.08 s; ordinary guide edit ~0.29 s; API doc edit ~0.29 s; template edit ~0.09 s; add/delete document ~0.22–0.26 s.
+- Cold source-to-site with prepared Doxygen XML/normalised API JSON ~3.25 s (vs 17.3 s upstream complete upstream including Doxygen+Eleventy); API extraction XML→JSON remains a separate authoritative stage.
+
+## Verified results
+
+- Site verification: **0 issues**; route parity 6 / None; content mismatches 0; links/anchors issues 0.
+- API verification: **0 issues**; 324/324 compounds, 3322 members, 3322 signatures, 2029/2029 doc probes, 5571 links; negative controls 4/4.
+- Site negative controls: 5/5 detected; clean after restore: True.
+- Round 2 incremental correctness: byte-identical A→B→A restoration, add/delete cleanup, missing-output repair, template round-trip, search/nav consistency and clean-build equivalence verified; stale cache/API/search/nav negative controls detected (see `verification/round2-tests.json` and campaign evidence).
+
+Structured reports: `verification/verify-site.json`, `verification/verify-api.json`, `verification/negative-site.json`, `verification/round2-tests.json`; benchmarks: `benchmarks/results.json`.
+
+## Round 2 measured performance (prepared-input workload definitions in campaign report)
+
+- cold source to site seconds: **3.254 s (n=3; range 3.247–3.263)**
+- prepared input full seconds: **0.400 s (n=3; range 0.393–0.408)**
+- settled no change seconds: **0.082 s (n=10; range 0.077–0.089)**
+- ordinary doc edit seconds: **0.297 s (n=5; range 0.282–0.301)**
+- api doc edit seconds: **0.288 s (n=5; range 0.282–0.305)**
+- template edit seconds: **0.098 s (n=5; range 0.094–0.100)**
+- add document seconds: **0.258 s (n=3; range 0.254–0.279)**
+- delete document seconds: **0.219 s (n=3; range 0.213–0.223)**
+
+Full sample arrays and rebuilt-page counts are in `benchmarks/results.json`; all numbers are direct wall-clock measurements on the single benchmark host unless explicitly qualified. No-change invocations use Nift's incremental `nift build` (not `--all`) and rebuild exactly zero pages.
+
+## Reproduce
+
+```sh
+# Acquire pinned upstream sources/toolchain as described in investigation/BASELINE.md
+# Round 2 preparation/publish entry points:
+#   Newton:   scripts/prepare2.py / scripts/publish.py
+#   OpenUSD:  scripts/prepare2.py / scripts/publish.py (guide sources + normalized Doxygen API JSON)
+#   Disney:   agent scripts/prepare.py + scripts/publish.py; faithful scripts/publish.mjs (npm install first)
+#   Smithy4s: scripts/prepare2.py / scripts/publish.py (source/raw + validated source/mdoc cache)
+#   MaterialX:scripts/prepare2.py / scripts/publish.py (website source + docs Markdown + normalized Doxygen JSON)
+# Verify against freshly frozen upstream baselines; raw benchmark and correctness evidence is in benchmarks/ and verification/.
+```
+
+Generated contexts/outputs, dependencies and large upstream checkouts are intentionally omitted from this repository. Disney upstream content, policy text, hero image, React source and catalogue data are excluded from public repositories pending permission.
+
+## Known limitations and divergences
+
+- Round 2 targets are engineering objectives, not hard certification requirements; measured values above are reported honestly including any misses (see report for target comparison).
+- Expensive upstream generators remain required for the work they uniquely own: Doxygen for C++ parsing, sbt/mdoc for executable Scala examples when their source changes, Python/Warp introspection provenance for Newton's API model, and notebook execution when code/dependencies change. Sphinx/Eleventy/Next.js runtime publication was removed.
+- Newton notebooks: a cache-empty publication must execute notebooks (measured execution ~268 s on CPU-only host); valid retained outputs or code-unchanged prose edits do not execute notebooks. The retained Python/Warp API model is an authoritative validated extraction rather than a fresh Sphinx autodoc run.
+- Smithy4s compiled example edits require selective mdoc refresh (external sbt/mdoc stage); stale compiled examples are rejected until refreshed.
+- OpenUSD full Doxygen baseline timing predates the final +131 markdown documentation pages (+2%); full-pipeline figure is qualified. Doxygen graph/source auxiliary pages are replaced by structured links.
+- Verification is exhaustive for canonical routes/content/API inventories and sampled for browser/axe accessibility; sampled checks are not full WCAG certification.
+- Detailed per-project limitations are retained in `investigation/KNOWN-DIVERGENCES.md` and the campaign report.
+
+## Licence
+
+Experiment tooling, templates and scripts: Apache-2.0. Upstream content remains under upstream terms/notices; see `ATTRIBUTION.md`.
+## Round 3 — Industrialised engineering
+
+Round 3 keeps certified Nift v4.24.0 and focuses on dependency-aware caching, avoiding whole-corpus rewrites, and independent verification. Full current-only results and honest target misses are in [`benchmarks/round3-results.json`](benchmarks/round3-results.json).
+
+- Changes: Dependency-aware guide/docs/API/assets/search stages retained; Round 3 verified the API source bundle is regenerated/present and rechecked current no-op timings. Further pre-render/API-body work not completed in this pass.
+- Prepared-input publication: **0.4 s**, target 0.3 s
+- Settled no-change publication: **0.1 s**, target 0.06 s
+- Ordinary guide/content edit: **0.297 s**, target 0.15 s
+
+- Verification: site 0 issues across 6 routes; API: 324 compounds / 3,322 members and signatures / 2,029 doc probes; negative controls: site 5/5, API 4/4.
+- v4.25 native task-runner evaluation is blocked: the candidate is not officially published/tagged (`published: false`); headline measurements use certified v4.24.0.
+- Round 1 and Round 2 history is preserved via repository tags `round1` and `round2`.
+## Round 4 — Final engineering round
+
+Round 4 repairs the published report layout/graphic/benchmark provenance, completes selective mdoc and Newton API/notebook workflows, evaluates released Nift v4.25 tasks, and records final paired measurements.
+
+- Final paired results for this variant: `{"prepared": 0.5, "noop": 0.11, "edit": 0.43}` (full raw samples/CIs/RSS in `benchmarks/round4-results.json`).
+- Round 4 paired final measurements recorded; targets remain partial/missed as documented in the report.
+- v4.25.0 released and verified; task-runner evaluation evidence in `benchmarks/v425-eval-results.json` / `benchmarks/v425-release.json`.
+- Round 1, Round 2 and Round 3 history preserved via tags `round1`, `round2`, `round3`.
+## Round 5 — Optimisation, correctness closure and production readiness
+
+Round 5 closes correctness gaps, implements faithful OpenUSD pre-rendering and selective Smithy link hygiene, restores OpenUSD canonical corpus coverage, evaluates production v4.25 shared-cache tasks, and publishes fresh complete cold and 10-repetition paired benchmarks.
+
+- Final v4.25 paired medians for this variant: `{"prepared": 0.27, "noop": 0.09, "edit": 0.39}` (raw samples/CIs/RSS in `benchmarks/round5-results.json`; summary in `benchmarks/round5-summary.json`).
+- Complete cold with API JSON retained 3.82 s; prepared 0.235–0.27 s; no-op 0.09 s; edit 0.38–0.39 s.
+- Round 1–4 history preserved via tags `round1`, `round2`, `round3`, `round4`.
