@@ -1,0 +1,760 @@
+{
+  "project": "materialx",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "date": "2026-12-30T08:16:27Z",
+  "upstream": {
+    "complete_cold": {
+      "n": 3,
+      "median": 17.2964,
+      "min": 17.2529,
+      "max": 17.5711,
+      "samples": [
+        17.2529,
+        17.2964,
+        17.5711
+      ]
+    },
+    "api_only_extraction": {
+      "n": 3,
+      "median": 16.3932,
+      "min": 16.3276,
+      "max": 16.6192,
+      "samples": [
+        16.3276,
+        16.3932,
+        16.6192
+      ]
+    },
+    "guide_only_eleventy": {
+      "n": 3,
+      "median": 0.9099,
+      "min": 0.8632,
+      "max": 0.9231,
+      "samples": [
+        0.8632,
+        0.9099,
+        0.9231
+      ]
+    },
+    "last_stages": [
+      [
+        "cmake_configure",
+        0.4861,
+        71.88
+      ],
+      [
+        "doxygen_generate",
+        15.5701,
+        110.52
+      ],
+      [
+        "copy_api_into_site",
+        0.337,
+        0
+      ],
+      [
+        "eleventy_site_build",
+        0.9032,
+        133.37
+      ]
+    ],
+    "output": {
+      "files": 2824,
+      "bytes": 343555149,
+      "html_pages": 706,
+      "js_bytes": 1203480,
+      "js_files": 405,
+      "css_bytes": 131387,
+      "top_js": [
+        [
+          "docs/api/jquery.js",
+          176630
+        ],
+        [
+          "docs/api/search/all_7.js",
+          81320
+        ],
+        [
+          "docs/api/search/functions_6.js",
+          74951
+        ],
+        [
+          "docs/api/search/all_12.js",
+          40753
+        ],
+        [
+          "docs/api/search/functions_10.js",
+          30940
+        ],
+        [
+          "docs/api/search/all_3.js",
+          26855
+        ],
+        [
+          "docs/api/search/search.js",
+          24093
+        ],
+        [
+          "docs/api/navtreeindex4.js",
+          18292
+        ],
+        [
+          "docs/api/navtreeindex7.js",
+          18069
+        ],
+        [
+          "docs/api/navtreeindex6.js",
+          17949
+        ]
+      ]
+    },
+    "guide_edit": {
+      "n": 3,
+      "median": 0.908,
+      "min": 0.9025,
+      "max": 0.9424,
+      "samples": [
+        0.9025,
+        0.908,
+        0.9424
+      ]
+    },
+    "navigation_edit": {
+      "n": 3,
+      "median": 0.9103,
+      "min": 0.8897,
+      "max": 0.9212,
+      "samples": [
+        0.8897,
+        0.9103,
+        0.9212
+      ]
+    },
+    "initial_js": null,
+    "api_symbol_edit_complete": {
+      "samples": [
+        3.074
+      ],
+      "breakdown": {
+        "doxygen_html_xml": 1.5987,
+        "copy_api": 0.5292,
+        "eleventy": 0.9461,
+        "total_seconds": 3.074
+      }
+    }
+  },
+  "faithful": {
+    "cold": {
+      "n": 5,
+      "median": 3.7258,
+      "min": 3.6276,
+      "max": 3.7941,
+      "samples": [
+        3.6276,
+        3.7003,
+        3.7258,
+        3.7569,
+        3.7941
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 3.6611,
+      "min": 3.6204,
+      "max": 3.6855,
+      "samples": [
+        3.6204,
+        3.6495,
+        3.6611,
+        3.6846,
+        3.6855
+      ]
+    },
+    "prep_nochange": {
+      "n": 5,
+      "median": 3.3843,
+      "min": 3.3406,
+      "max": 3.4077,
+      "samples": [
+        3.3406,
+        3.3683,
+        3.3843,
+        3.404,
+        3.4077
+      ]
+    },
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.2798,
+      "min": 0.2768,
+      "max": 0.2812,
+      "samples": [
+        0.2768,
+        0.2778,
+        0.2798,
+        0.2806,
+        0.2812
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep": 3.5188,
+        "nift": 0.2753,
+        "prep_rss": 236.98,
+        "nift_rss": 15.32
+      },
+      {
+        "prep": 3.4809,
+        "nift": 0.276,
+        "prep_rss": 236.08,
+        "nift_rss": 15.32
+      },
+      {
+        "prep": 3.3597,
+        "nift": 0.2679,
+        "prep_rss": 236.08,
+        "nift_rss": 15.04
+      },
+      {
+        "prep": 3.4211,
+        "nift": 0.2792,
+        "prep_rss": 237.08,
+        "nift_rss": 15.43
+      },
+      {
+        "prep": 3.4433,
+        "nift": 0.2825,
+        "prep_rss": 236.04,
+        "nift_rss": 15.71
+      }
+    ],
+    "output": {
+      "files": 414,
+      "bytes": 285681984,
+      "html_pages": 351,
+      "js_bytes": 2976,
+      "js_files": 1,
+      "css_bytes": 74739,
+      "top_js": [
+        [
+          "assets/app.js",
+          2976
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.2846,
+      "min": 0.2794,
+      "max": 0.2883,
+      "samples": [
+        0.2794,
+        0.283,
+        0.2846,
+        0.2875,
+        0.2883
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0073,
+      "min": 0.0069,
+      "max": 0.0082,
+      "samples": [
+        0.0069,
+        0.007,
+        0.0073,
+        0.0075,
+        0.0082
+      ]
+    },
+    "targeted_api_page": {
+      "n": 5,
+      "median": 0.0128,
+      "min": 0.0122,
+      "max": 0.0129,
+      "samples": [
+        0.0122,
+        0.0124,
+        0.0128,
+        0.0129,
+        0.0129
+      ]
+    },
+    "search_index": {
+      "n": 5,
+      "median": 1.037,
+      "min": 1.0107,
+      "max": 1.0458,
+      "samples": [
+        1.0107,
+        1.015,
+        1.037,
+        1.0392,
+        1.0458
+      ]
+    },
+    "guide_edit_complete": {
+      "n": 3,
+      "median": 3.7847,
+      "min": 3.703,
+      "max": 3.7985,
+      "samples": [
+        3.703,
+        3.7847,
+        3.7985
+      ]
+    },
+    "guide_edit_nift_only": {
+      "n": 3,
+      "median": 0.2865,
+      "min": 0.2849,
+      "max": 0.288,
+      "samples": [
+        0.2849,
+        0.2865,
+        0.288
+      ]
+    },
+    "api_extract_and_prep": {
+      "n": 3,
+      "median": 1.0082,
+      "min": 1.0071,
+      "max": 1.0163,
+      "samples": [
+        1.0071,
+        1.0082,
+        1.0163
+      ]
+    },
+    "api_targeted_nift": {
+      "n": 3,
+      "median": 0.013,
+      "min": 0.0124,
+      "max": 0.0143,
+      "samples": [
+        0.0124,
+        0.013,
+        0.0143
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 2976,
+      "scripts": [
+        [
+          "/assets/app.js",
+          2976
+        ]
+      ]
+    },
+    "complete_cold_with_doxygen_xml": {
+      "summary": {
+        "n": 3,
+        "median": 5.7826,
+        "min": 5.7741,
+        "max": 5.9854,
+        "samples": [
+          5.7741,
+          5.7826,
+          5.9854
+        ]
+      },
+      "breakdown": [
+        {
+          "doxygen_xml": 1.3977,
+          "extract_json": 0.73,
+          "prepare": 3.5657,
+          "nift_render": 0.292,
+          "max_rss_mib": 236.95,
+          "total_seconds": 5.9854
+        },
+        {
+          "doxygen_xml": 1.4112,
+          "extract_json": 0.7048,
+          "prepare": 3.383,
+          "nift_render": 0.2751,
+          "max_rss_mib": 237.08,
+          "total_seconds": 5.7741
+        },
+        {
+          "doxygen_xml": 1.3393,
+          "extract_json": 0.723,
+          "prepare": 3.4445,
+          "nift_render": 0.2758,
+          "max_rss_mib": 236.08,
+          "total_seconds": 5.7826
+        }
+      ]
+    },
+    "api_symbol_edit_complete": {
+      "summary": {
+        "n": 2,
+        "median": 3.0303,
+        "min": 2.998,
+        "max": 3.0625,
+        "samples": [
+          2.998,
+          3.0625
+        ]
+      },
+      "breakdown": [
+        {
+          "doxygen_xml": 1.5055,
+          "extract_json": 0.7294,
+          "api_prepare": 0.3549,
+          "track": 0.1814,
+          "nift_render": 0.2913,
+          "total_seconds": 3.0625
+        },
+        {
+          "doxygen_xml": 1.5072,
+          "extract_json": 0.6955,
+          "api_prepare": 0.3394,
+          "track": 0.1768,
+          "nift_render": 0.2791,
+          "total_seconds": 2.998
+        }
+      ]
+    },
+    "guide_only_prepare": {
+      "n": 3,
+      "median": 0.1785,
+      "min": 0.1763,
+      "max": 0.1822,
+      "samples": [
+        0.1763,
+        0.1785,
+        0.1822
+      ]
+    },
+    "api_only_prepare_without_doxygen": {
+      "n": 3,
+      "median": 0.3512,
+      "min": 0.342,
+      "max": 0.3645,
+      "samples": [
+        0.342,
+        0.3512,
+        0.3645
+      ]
+    },
+    "search_prepare": {
+      "n": 3,
+      "median": 1.0221,
+      "min": 1.0145,
+      "max": 1.0539,
+      "samples": [
+        1.0145,
+        1.0221,
+        1.0539
+      ]
+    }
+  },
+  "agent": {
+    "cold": {
+      "n": 5,
+      "median": 3.7428,
+      "min": 3.7109,
+      "max": 3.795,
+      "samples": [
+        3.7109,
+        3.7337,
+        3.7428,
+        3.7649,
+        3.795
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 3.7446,
+      "min": 3.695,
+      "max": 3.7897,
+      "samples": [
+        3.695,
+        3.731,
+        3.7446,
+        3.7809,
+        3.7897
+      ]
+    },
+    "prep_nochange": {
+      "n": 5,
+      "median": 3.4215,
+      "min": 3.3679,
+      "max": 3.4769,
+      "samples": [
+        3.3679,
+        3.4158,
+        3.4215,
+        3.4489,
+        3.4769
+      ]
+    },
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.3231,
+      "min": 0.3128,
+      "max": 0.332,
+      "samples": [
+        0.3128,
+        0.3152,
+        0.3231,
+        0.3271,
+        0.332
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep": 3.3992,
+        "nift": 0.3117,
+        "prep_rss": 237.4,
+        "nift_rss": 15.29
+      },
+      {
+        "prep": 3.4285,
+        "nift": 0.3143,
+        "prep_rss": 237.38,
+        "nift_rss": 15.55
+      },
+      {
+        "prep": 3.455,
+        "nift": 0.3099,
+        "prep_rss": 237.28,
+        "nift_rss": 15.23
+      },
+      {
+        "prep": 3.467,
+        "nift": 0.328,
+        "prep_rss": 236.14,
+        "nift_rss": 15.56
+      },
+      {
+        "prep": 3.434,
+        "nift": 0.2997,
+        "prep_rss": 237.28,
+        "nift_rss": 14.89
+      }
+    ],
+    "output": {
+      "files": 413,
+      "bytes": 285783384,
+      "html_pages": 351,
+      "js_bytes": 4023,
+      "js_files": 1,
+      "css_bytes": 76451,
+      "top_js": [
+        [
+          "assets/site.js",
+          4023
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.3258,
+      "min": 0.3138,
+      "max": 0.332,
+      "samples": [
+        0.3138,
+        0.3215,
+        0.3258,
+        0.3289,
+        0.332
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0084,
+      "min": 0.0072,
+      "max": 0.0088,
+      "samples": [
+        0.0072,
+        0.0075,
+        0.0084,
+        0.0086,
+        0.0088
+      ]
+    },
+    "targeted_api_page": {
+      "n": 5,
+      "median": 0.013,
+      "min": 0.0125,
+      "max": 0.0141,
+      "samples": [
+        0.0125,
+        0.0127,
+        0.013,
+        0.0136,
+        0.0141
+      ]
+    },
+    "search_index": {
+      "n": 5,
+      "median": 1.0085,
+      "min": 0.987,
+      "max": 1.0222,
+      "samples": [
+        0.987,
+        1.0021,
+        1.0085,
+        1.0166,
+        1.0222
+      ]
+    },
+    "guide_edit_complete": {
+      "n": 3,
+      "median": 3.6717,
+      "min": 3.6596,
+      "max": 3.6821,
+      "samples": [
+        3.6596,
+        3.6717,
+        3.6821
+      ]
+    },
+    "guide_edit_nift_only": {
+      "n": 3,
+      "median": 0.3241,
+      "min": 0.317,
+      "max": 0.3284,
+      "samples": [
+        0.317,
+        0.3241,
+        0.3284
+      ]
+    },
+    "api_extract_and_prep": {
+      "n": 3,
+      "median": 1.0018,
+      "min": 0.9905,
+      "max": 1.012,
+      "samples": [
+        0.9905,
+        1.0018,
+        1.012
+      ]
+    },
+    "api_targeted_nift": {
+      "n": 3,
+      "median": 0.0148,
+      "min": 0.0145,
+      "max": 0.015,
+      "samples": [
+        0.0145,
+        0.0148,
+        0.015
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 4023,
+      "scripts": [
+        [
+          "/assets/site.js",
+          4023
+        ]
+      ]
+    },
+    "complete_cold_with_doxygen_xml": {
+      "summary": {
+        "n": 3,
+        "median": 5.8731,
+        "min": 5.8642,
+        "max": 6.014,
+        "samples": [
+          5.8642,
+          5.8731,
+          6.014
+        ]
+      },
+      "breakdown": [
+        {
+          "doxygen_xml": 1.3478,
+          "extract_json": 0.7182,
+          "prepare": 3.495,
+          "nift_render": 0.3032,
+          "max_rss_mib": 237.25,
+          "total_seconds": 5.8642
+        },
+        {
+          "doxygen_xml": 1.3854,
+          "extract_json": 0.7113,
+          "prepare": 3.4665,
+          "nift_render": 0.3099,
+          "max_rss_mib": 237.26,
+          "total_seconds": 5.8731
+        },
+        {
+          "doxygen_xml": 1.3848,
+          "extract_json": 0.7153,
+          "prepare": 3.5936,
+          "nift_render": 0.3203,
+          "max_rss_mib": 235.31,
+          "total_seconds": 6.014
+        }
+      ]
+    },
+    "api_symbol_edit_complete": {
+      "summary": {
+        "n": 2,
+        "median": 2.9999,
+        "min": 2.9943,
+        "max": 3.0055,
+        "samples": [
+          2.9943,
+          3.0055
+        ]
+      },
+      "breakdown": [
+        {
+          "doxygen_xml": 1.4547,
+          "extract_json": 0.7097,
+          "api_prepare": 0.3447,
+          "track": 0.175,
+          "nift_render": 0.3214,
+          "total_seconds": 3.0055
+        },
+        {
+          "doxygen_xml": 1.4623,
+          "extract_json": 0.6904,
+          "api_prepare": 0.3397,
+          "track": 0.1755,
+          "nift_render": 0.3264,
+          "total_seconds": 2.9943
+        }
+      ]
+    },
+    "guide_only_prepare": {
+      "n": 3,
+      "median": 0.1742,
+      "min": 0.1742,
+      "max": 0.1834,
+      "samples": [
+        0.1742,
+        0.1742,
+        0.1834
+      ]
+    },
+    "api_only_prepare_without_doxygen": {
+      "n": 3,
+      "median": 0.3421,
+      "min": 0.3364,
+      "max": 0.3563,
+      "samples": [
+        0.3364,
+        0.3421,
+        0.3563
+      ]
+    },
+    "search_prepare": {
+      "n": 3,
+      "median": 1.0196,
+      "min": 1.0037,
+      "max": 1.0232,
+      "samples": [
+        1.0037,
+        1.0196,
+        1.0232
+      ]
+    }
+  }
+}

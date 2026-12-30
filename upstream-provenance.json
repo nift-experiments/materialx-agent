@@ -1,0 +1,12 @@
+{
+  "project": "MaterialX",
+  "variant": "agent",
+  "upstream_repo": "https://github.com/AcademySoftwareFoundation/MaterialX",
+  "upstream_commit": "670d0928feb760bdc7c52f86690aa0837afe35cd",
+  "documentation_version": "MaterialX 1.39.6 API release; website source @ db968d53",
+  "kind": "Eleventy website + Doxygen C++ API + Markdown specifications",
+  "licences": "Apache-2.0 library/docs; CC-BY-4.0 website; experiment tooling Apache-2.0",
+  "experiment": "Operation Imagineering (unofficial Nift Labs experiment)",
+  "website_repo": "https://github.com/AcademySoftwareFoundation/materialx-website",
+  "website_commit": "db968d53e8d194da48c89951ad6a588c5b67e750"
+}

@@ -1,0 +1,89 @@
+{
+  "core": {
+    "pages_expected": 324,
+    "pages_verified": 324,
+    "members_expected": 3322,
+    "members_verified": 3322,
+    "signatures_verified": 3322,
+    "base_refs_checked": 115,
+    "docs_checked": 2029,
+    "docs_matches": 2029,
+    "api_links_checked": 5571,
+    "api_anchors_checked": 28,
+    "broken_links": 0,
+    "issues_count": 0,
+    "issues_sample": [],
+    "seconds": 6.239
+  },
+  "negative_controls": [
+    {
+      "control": "missing_api_symbol",
+      "clean_before": true,
+      "detected": true,
+      "issue_types": [
+        "missing_member"
+      ],
+      "issues_count": 1,
+      "sample": [
+        {
+          "type": "missing_member",
+          "compound": "class_aggregate_type_syntax",
+          "member": "class_aggregate_type_syntax_1a5276841b3424d26fb7e32694a3977fd7",
+          "name": "AggregateTypeSyntax"
+        }
+      ]
+    },
+    {
+      "control": "incorrect_signature",
+      "clean_before": true,
+      "detected": true,
+      "issue_types": [
+        "signature_mismatch"
+      ],
+      "issues_count": 1,
+      "sample": [
+        {
+          "type": "signature_mismatch",
+          "compound": "class_aggregate_type_syntax",
+          "member": "class_aggregate_type_syntax_1a5276841b3424d26fb7e32694a3977fd7",
+          "name": "AggregateTypeSyntax",
+          "expected": "AggregateTypeSyntax (const Syntax *parent, const string &name, const string &defaultValue, const string &uniformDefaultValue, const string &typeAlias=EMPTY_STRING, const string &typeDefinition=EMPTY_S",
+          "got": "TAMPERED AggregateTypeSyntax (const Syntax *parent, const string &name, const string &defaultValue, const string &uniformDefaultValue, const string &typeAlias=EMPTY_STRING, const string &typeDefinitio"
+        }
+      ]
+    },
+    {
+      "control": "missing_api_page",
+      "clean_before": true,
+      "detected": true,
+      "issue_types": [
+        "missing_page"
+      ],
+      "issues_count": 1,
+      "sample": [
+        {
+          "type": "missing_page",
+          "compound": "class_aggregate_type_syntax",
+          "expected": "docs/api/class_aggregate_type_syntax.html"
+        }
+      ]
+    },
+    {
+      "control": "broken_anchor",
+      "clean_before": true,
+      "detected": true,
+      "issue_types": [
+        "broken_api_anchor"
+      ],
+      "issues_count": 1,
+      "sample": [
+        {
+          "type": "broken_api_anchor",
+          "page": "class_aggregate_type_syntax.html",
+          "href": "index.html#definitely-missing-anchor"
+        }
+      ]
+    }
+  ],
+  "clean_after_negative_controls": true
+}

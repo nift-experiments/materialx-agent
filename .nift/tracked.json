@@ -1,0 +1,1754 @@
+{
+  "tracked": [
+    {
+      "name": "Contributing",
+      "title": "Contributing",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "DeveloperReference",
+      "title": "Developer Reference",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "Specification",
+      "title": "Specification",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "ThirdPartySupport",
+      "title": "Third Party Support",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "Tools",
+      "title": "ShaderGen and MaterialXView",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "index",
+      "title": "Home",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.GeomExts",
+      "title": "MaterialX Geometry Extensions",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.NPRSpec",
+      "title": "MaterialX NPR Shading Nodes",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.PBRSpec",
+      "title": "MaterialX Physically Based Shading Nodes",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.Proposals",
+      "title": "MaterialX: Proposed Additions and Changes",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.Specification",
+      "title": "MaterialX: An Open Standard for Network-Based CG Object Looks",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.StandardNodes",
+      "title": "MaterialX Standard Nodes",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/MaterialX.Supplement",
+      "title": "MaterialX: Supplemental Notes",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/Specification/index",
+      "title": "README",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/DeveloperGuide/GraphEditor",
+      "title": "MaterialX Graph Editor",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/DeveloperGuide/MainPage",
+      "title": "MaterialX Overview",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/DeveloperGuide/ShaderGeneration",
+      "title": "Shader Generation",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "documents/DeveloperGuide/Viewer",
+      "title": "MaterialX Viewer",
+      "template": "templates/guide.html"
+    },
+    {
+      "name": "docs/api/_camera_8h",
+      "title": "Camera.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_cgltf_loader_8h",
+      "title": "CgltfLoader.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_color_management_system_8h",
+      "title": "ColorManagementSystem.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_compound_node_8h",
+      "title": "CompoundNode.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_default_color_management_system_8h",
+      "title": "DefaultColorManagementSystem.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_definition_8h",
+      "title": "Definition.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_document_8h",
+      "title": "Document.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_element_8h",
+      "title": "Element.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_environ_8h",
+      "title": "Environ.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_essl_shader_generator_8h",
+      "title": "EsslShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_essl_syntax_8h",
+      "title": "EsslSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_factory_8h",
+      "title": "Factory.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_file_8h",
+      "title": "File.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_g_l_cocoa_wrappers_8h",
+      "title": "GLCocoaWrappers.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_g_l_context_8h",
+      "title": "GLContext.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_g_l_framebuffer_8h",
+      "title": "GLFramebuffer.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_g_l_texture_handler_8h",
+      "title": "GLTextureHandler.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_g_l_util_8h",
+      "title": "GLUtil.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_gen_context_8h",
+      "title": "GenContext.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_gen_options_8h",
+      "title": "GenOptions.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_gen_user_data_8h",
+      "title": "GenUserData.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_geom_8h",
+      "title": "Geom.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_geometry_handler_8h",
+      "title": "GeometryHandler.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_material_8h",
+      "title": "GlslMaterial.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_program_8h",
+      "title": "GlslProgram.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_renderer_8h",
+      "title": "GlslRenderer.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_resource_binding_context_8h",
+      "title": "GlslResourceBindingContext.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_shader_generator_8h",
+      "title": "GlslShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_glsl_syntax_8h",
+      "title": "GlslSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_harmonics_8h",
+      "title": "Harmonics.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_hw_shader_generator_8h",
+      "title": "HwShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_image_8h",
+      "title": "Image.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_image_handler_8h",
+      "title": "ImageHandler.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_interface_8h",
+      "title": "Interface.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_light_handler_8h",
+      "title": "LightHandler.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_look_8h",
+      "title": "Look.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_main_page_8md",
+      "title": "MainPage.md",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_8h",
+      "title": "Material.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_node_8h",
+      "title": "MaterialNode.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_core_2_exception_8h",
+      "title": "Exception.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_core_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_core_2_library_8h",
+      "title": "Library.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_core_2_types_8h",
+      "title": "Types.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_core_2_util_8h",
+      "title": "Util.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_format_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_format_2_util_8h",
+      "title": "Util.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_glsl_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_mdl_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_osl_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_shader_2_exception_8h",
+      "title": "Exception.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_shader_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_shader_2_library_8h",
+      "title": "Library.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_shader_2_util_8h",
+      "title": "Util.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_gen_slang_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_2_texture_baker_8h",
+      "title": "TextureBaker.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_2_types_8h",
+      "title": "Types.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_2_util_8h",
+      "title": "Util.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_glsl_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_glsl_2_texture_baker_8h",
+      "title": "TextureBaker.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_hw_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_material_x_render_osl_2_export_8h",
+      "title": "Export.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_mdl_shader_generator_8h",
+      "title": "MdlShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_mdl_syntax_8h",
+      "title": "MdlSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_mesh_8h",
+      "title": "Mesh.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_node_8h",
+      "title": "Node.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_ocio_color_management_system_8h",
+      "title": "OcioColorManagementSystem.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_ocio_node_8h",
+      "title": "OcioNode.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_oiio_image_loader_8h",
+      "title": "OiioImageLoader.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_osl_network_shader_generator_8h",
+      "title": "OslNetworkShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_osl_network_syntax_8h",
+      "title": "OslNetworkSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_osl_renderer_8h",
+      "title": "OslRenderer.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_osl_shader_generator_8h",
+      "title": "OslShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_osl_syntax_8h",
+      "title": "OslSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_property_8h",
+      "title": "Property.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_8h",
+      "title": "Shader.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_generator_8h",
+      "title": "ShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_graph_8h",
+      "title": "ShaderGraph.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_graph_refactor_8h",
+      "title": "ShaderGraphRefactor.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_material_8h",
+      "title": "ShaderMaterial.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_node_8h",
+      "title": "ShaderNode.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_node_impl_8h",
+      "title": "ShaderNodeImpl.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_renderer_8h",
+      "title": "ShaderRenderer.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_stage_8h",
+      "title": "ShaderStage.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_shader_translator_8h",
+      "title": "ShaderTranslator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_simple_window_8h",
+      "title": "SimpleWindow.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_slang_shader_generator_8h",
+      "title": "SlangShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_slang_syntax_8h",
+      "title": "SlangSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_source_code_node_8h",
+      "title": "SourceCodeNode.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_stb_image_loader_8h",
+      "title": "StbImageLoader.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_surface_node_glsl_8h",
+      "title": "SurfaceNodeGlsl.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_syntax_8h",
+      "title": "Syntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_timer_8h",
+      "title": "Timer.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_tiny_obj_loader_8h",
+      "title": "TinyObjLoader.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_traversal_8h",
+      "title": "Traversal.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_type_desc_8h",
+      "title": "TypeDesc.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_unit_8h",
+      "title": "Unit.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_unit_system_8h",
+      "title": "UnitSystem.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_value_8h",
+      "title": "Value.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_variant_8h",
+      "title": "Variant.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_vk_resource_binding_context_8h",
+      "title": "VkResourceBindingContext.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_vk_shader_generator_8h",
+      "title": "VkShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_vk_syntax_8h",
+      "title": "VkSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_wgsl_resource_binding_context_8h",
+      "title": "WgslResourceBindingContext.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_wgsl_shader_generator_8h",
+      "title": "WgslShaderGenerator.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_wgsl_syntax_8h",
+      "title": "WgslSyntax.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_window_cocoa_wrappers_8h",
+      "title": "WindowCocoaWrappers.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_window_wrapper_8h",
+      "title": "WindowWrapper.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/_xml_io_8h",
+      "title": "XmlIo.h",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_aggregate_type_syntax",
+      "title": "AggregateTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_aggregate_value",
+      "title": "AggregateValue",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_attribute_def",
+      "title": "AttributeDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_backdrop",
+      "title": "Backdrop",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_camera",
+      "title": "Camera",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_cgltf_loader",
+      "title": "CgltfLoader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_collection",
+      "title": "Collection",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_color3",
+      "title": "Color3",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_color3d",
+      "title": "Color3d",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_color4",
+      "title": "Color4",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_color_management_system",
+      "title": "ColorManagementSystem",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_comment_element",
+      "title": "CommentElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_compound_node",
+      "title": "CompoundNode",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_default_color_management_system",
+      "title": "DefaultColorManagementSystem",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_distribute_layer_over_mix_refactor",
+      "title": "DistributeLayerOverMixRefactor",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_document",
+      "title": "Document",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_edge",
+      "title": "Edge",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_element",
+      "title": "Element",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_element_equivalence_options",
+      "title": "ElementEquivalenceOptions",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_essl_shader_generator",
+      "title": "EsslShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_essl_syntax",
+      "title": "EsslSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception",
+      "title": "Exception",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_file_missing",
+      "title": "ExceptionFileMissing",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_found_cycle",
+      "title": "ExceptionFoundCycle",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_orphaned_element",
+      "title": "ExceptionOrphanedElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_parse_error",
+      "title": "ExceptionParseError",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_render_error",
+      "title": "ExceptionRenderError",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_shader_gen_error",
+      "title": "ExceptionShaderGenError",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_exception_type_error",
+      "title": "ExceptionTypeError",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_factory",
+      "title": "Factory",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_file_path",
+      "title": "FilePath",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_file_search_path",
+      "title": "FileSearchPath",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_g_l_context",
+      "title": "GLContext",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_g_l_framebuffer",
+      "title": "GLFramebuffer",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_g_l_texture_handler",
+      "title": "GLTextureHandler",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_gen_context",
+      "title": "GenContext",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_gen_mdl_options",
+      "title": "GenMdlOptions",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_gen_options",
+      "title": "GenOptions",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_gen_user_data",
+      "title": "GenUserData",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_generic_element",
+      "title": "GenericElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geom_element",
+      "title": "GeomElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geom_info",
+      "title": "GeomInfo",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geom_path",
+      "title": "GeomPath",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geom_prop",
+      "title": "GeomProp",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geom_prop_def",
+      "title": "GeomPropDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geometry_handler",
+      "title": "GeometryHandler",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_geometry_loader",
+      "title": "GeometryLoader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_material",
+      "title": "GlslMaterial",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_program",
+      "title": "GlslProgram",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_renderer",
+      "title": "GlslRenderer",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_resource_binding_context",
+      "title": "GlslResourceBindingContext",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_shader_generator",
+      "title": "GlslShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_struct_type_syntax",
+      "title": "GlslStructTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_glsl_syntax",
+      "title": "GlslSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_graph_element",
+      "title": "GraphElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_graph_iterator",
+      "title": "GraphIterator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_half",
+      "title": "Half",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_image",
+      "title": "Image",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_image_handler",
+      "title": "ImageHandler",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_image_loader",
+      "title": "ImageLoader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_image_sampling_properties",
+      "title": "ImageSamplingProperties",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_implementation",
+      "title": "Implementation",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_inheritance_iterator",
+      "title": "InheritanceIterator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_input",
+      "title": "Input",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_interface_element",
+      "title": "InterfaceElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_light_handler",
+      "title": "LightHandler",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_linear_unit_converter",
+      "title": "LinearUnitConverter",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_look",
+      "title": "Look",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_look_group",
+      "title": "LookGroup",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_material_assign",
+      "title": "MaterialAssign",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_material_node",
+      "title": "MaterialNode",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_matrix33",
+      "title": "Matrix33",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_matrix44",
+      "title": "Matrix44",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_matrix_base",
+      "title": "MatrixBase",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_matrix_n",
+      "title": "MatrixN",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mdl_shader_generator",
+      "title": "MdlShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mdl_struct_type_syntax",
+      "title": "MdlStructTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mdl_syntax",
+      "title": "MdlSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_member",
+      "title": "Member",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mesh",
+      "title": "Mesh",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mesh_partition",
+      "title": "MeshPartition",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_mesh_stream",
+      "title": "MeshStream",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_newline_element",
+      "title": "NewlineElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_node",
+      "title": "Node",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_node_def",
+      "title": "NodeDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_node_elision_refactor",
+      "title": "NodeElisionRefactor",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_node_graph",
+      "title": "NodeGraph",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_nop_node",
+      "title": "NopNode",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_osl_network_shader_generator",
+      "title": "OslNetworkShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_osl_network_syntax",
+      "title": "OslNetworkSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_osl_renderer",
+      "title": "OslRenderer",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_osl_shader_generator",
+      "title": "OslShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_osl_syntax",
+      "title": "OslSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_output",
+      "title": "Output",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_port_element",
+      "title": "PortElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_premultiplied_bsdf_add_refactor",
+      "title": "PremultipliedBsdfAddRefactor",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_property",
+      "title": "Property",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_property_assign",
+      "title": "PropertyAssign",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_property_set",
+      "title": "PropertySet",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_property_set_assign",
+      "title": "PropertySetAssign",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_quaternion",
+      "title": "Quaternion",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_scalar_type_syntax",
+      "title": "ScalarTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_scoped_float_formatting",
+      "title": "ScopedFloatFormatting",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_scoped_set_variable_name",
+      "title": "ScopedSetVariableName",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_scoped_timer",
+      "title": "ScopedTimer",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_sh_coeffs",
+      "title": "ShCoeffs",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader",
+      "title": "Shader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_generator",
+      "title": "ShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_graph",
+      "title": "ShaderGraph",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_graph_edge",
+      "title": "ShaderGraphEdge",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_graph_edge_iterator",
+      "title": "ShaderGraphEdgeIterator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_graph_refactor",
+      "title": "ShaderGraphRefactor",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_input",
+      "title": "ShaderInput",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_material",
+      "title": "ShaderMaterial",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_metadata_registry",
+      "title": "ShaderMetadataRegistry",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_node",
+      "title": "ShaderNode",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_node_1_1_classification",
+      "title": "ShaderNode::Classification",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_node_impl",
+      "title": "ShaderNodeImpl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_output",
+      "title": "ShaderOutput",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_port",
+      "title": "ShaderPort",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_port_flag",
+      "title": "ShaderPortFlag",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_renderer",
+      "title": "ShaderRenderer",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_stage",
+      "title": "ShaderStage",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shader_translator",
+      "title": "ShaderTranslator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_shadow_state",
+      "title": "ShadowState",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_simple_window",
+      "title": "SimpleWindow",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_slang_shader_generator",
+      "title": "SlangShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_slang_struct_type_syntax",
+      "title": "SlangStructTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_slang_syntax",
+      "title": "SlangSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_source_code_node",
+      "title": "SourceCodeNode",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_stb_image_loader",
+      "title": "StbImageLoader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_string_resolver",
+      "title": "StringResolver",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_string_type_syntax",
+      "title": "StringTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_struct_member_desc",
+      "title": "StructMemberDesc",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_struct_type_syntax",
+      "title": "StructTypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_syntax",
+      "title": "Syntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_target_def",
+      "title": "TargetDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_texture_baker",
+      "title": "TextureBaker",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_texture_baker_1_1_baked_constant",
+      "title": "TextureBaker::BakedConstant",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_texture_baker_1_1_baked_image",
+      "title": "TextureBaker::BakedImage",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_texture_baker_glsl",
+      "title": "TextureBakerGlsl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_tiny_obj_loader",
+      "title": "TinyObjLoader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_token",
+      "title": "Token",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_tree_iterator",
+      "title": "TreeIterator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_type_def",
+      "title": "TypeDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_type_desc",
+      "title": "TypeDesc",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_type_desc_1_1_data_block",
+      "title": "TypeDesc::DataBlock",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_type_syntax",
+      "title": "TypeSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_type_system",
+      "title": "TypeSystem",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_typed_element",
+      "title": "TypedElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_typed_value",
+      "title": "TypedValue",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_uninit",
+      "title": "Uninit",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit",
+      "title": "Unit",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit_converter",
+      "title": "UnitConverter",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit_converter_registry",
+      "title": "UnitConverterRegistry",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit_def",
+      "title": "UnitDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit_system",
+      "title": "UnitSystem",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_unit_type_def",
+      "title": "UnitTypeDef",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_value",
+      "title": "Value",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_value_element",
+      "title": "ValueElement",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_variable_block",
+      "title": "VariableBlock",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_variant",
+      "title": "Variant",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_variant_assign",
+      "title": "VariantAssign",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_variant_set",
+      "title": "VariantSet",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector2",
+      "title": "Vector2",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector3",
+      "title": "Vector3",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector3d",
+      "title": "Vector3d",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector4",
+      "title": "Vector4",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector4d",
+      "title": "Vector4d",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector_base",
+      "title": "VectorBase",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector_n",
+      "title": "VectorN",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vector_n_1_1_hash",
+      "title": "VectorN::Hash",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_visibility",
+      "title": "Visibility",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vk_resource_binding_context",
+      "title": "VkResourceBindingContext",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vk_shader_generator",
+      "title": "VkShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_vk_syntax",
+      "title": "VkSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_wgsl_resource_binding_context",
+      "title": "WgslResourceBindingContext",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_wgsl_shader_generator",
+      "title": "WgslShaderGenerator",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_wgsl_syntax",
+      "title": "WgslSyntax",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_window_wrapper",
+      "title": "WindowWrapper",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_xml_read_options",
+      "title": "XmlReadOptions",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/class_xml_write_options",
+      "title": "XmlWriteOptions",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_546385a85e5c5093756c0a3e05b32458",
+      "title": "source/MaterialXCore",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_5fc0aaf08badac7f0cca7cc1f3851aa0",
+      "title": "source/MaterialXGenGlsl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_6612e9528920fa40ce8c4fd3d8325bdb",
+      "title": "source/MaterialXFormat",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_6f6b26c1725e55c0b8de9298d68e5100",
+      "title": "source/MaterialXGenSlang",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_8a64f77280f95c02df24ce043d483600",
+      "title": "build-docs/documents",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_8c6d2b7fb0f1009468191a56b06a1387",
+      "title": "build-docs",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_8ca073c3db53ad438a93138c16688008",
+      "title": "source/MaterialXRenderHw",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_9e836a3bb50e6d927d8c8af99e7120ba",
+      "title": "source/MaterialXGenShader",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_a85ace03c6f38bda4812118dfd903108",
+      "title": "source/MaterialXRenderGlsl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_b07960269c0943959e50f8c16247d80a",
+      "title": "source/MaterialXRender",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_b2f33c71d4aa5e7af42a1ca61ff5af1b",
+      "title": "source",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_bcc0a5304453300bacb4a35e311434c3",
+      "title": "source/MaterialXGenGlsl/Nodes",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_bd0670de379c0a9ba0559930489aae86",
+      "title": "source/MaterialXRenderOsl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_c1922a18ac14f440d24df22cb59b0056",
+      "title": "source/MaterialXGenMdl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_d9f81756991d8691d4c8d724e8d889b9",
+      "title": "source/MaterialXGenOsl",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/dir_e53e9032ce144c574db816a15da8a81f",
+      "title": "source/MaterialXGenShader/Nodes",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/index",
+      "title": "index",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespace_m_d_l",
+      "title": "MDL",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespace_o_s_l",
+      "title": "OSL",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespace_o_s_l_network",
+      "title": "OSLNetwork",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespace_stage",
+      "title": "Stage",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespace_type",
+      "title": "Type",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/namespacestd",
+      "title": "std",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_color_space_transform",
+      "title": "ColorSpaceTransform",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_glsl_program_1_1_input",
+      "title": "GlslProgram::Input",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_image_sampling_key_hasher",
+      "title": "ImageSamplingKeyHasher",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_shader_metadata",
+      "title": "ShaderMetadata",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_shader_stage_1_1_scope",
+      "title": "ShaderStage::Scope",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_type_desc_1_1_hasher",
+      "title": "TypeDesc::Hasher",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_u_i_properties",
+      "title": "UIProperties",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_u_i_property_item",
+      "title": "UIPropertyItem",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/struct_unit_transform",
+      "title": "UnitTransform",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/union_half_1_1_bits",
+      "title": "Half::Bits",
+      "template": "templates/api-compound.html"
+    },
+    {
+      "name": "docs/api/annotated",
+      "title": "Class List",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/classes",
+      "title": "Class Index",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/namespaces",
+      "title": "Namespace List",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/files",
+      "title": "File List",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/modules",
+      "title": "Module List",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/pages",
+      "title": "Related Pages",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/hierarchy",
+      "title": "Class Hierarchy",
+      "template": "templates/api-index.html"
+    },
+    {
+      "name": "docs/api/inherits",
+      "title": "Class Hierarchy",
+      "template": "templates/api-index.html"
+    }
+  ]
+}

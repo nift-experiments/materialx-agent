@@ -1,0 +1,88 @@
+---
+title: Home
+---
+<figure>
+  <img alt="The Open Chess Set" src="images/OpenChessSet_Arnold_01.png">
+  <figcaption>The Open Chess Set (authored by Moeen and Mujtaba Sayed, contributed to MaterialX by SideFX, rendered in Arnold for Maya)</figcaption>
+</figure>
+
+<h2>MaterialX Overview</h2>
+<p>
+  <strong>MaterialX</strong> is an open standard for representing rich material and look-development
+  content in computer graphics, enabling its platform-independent description and exchange across
+  applications and renderers.  Launched at
+  <a href="https://www.ilm.com/">Industrial Light & Magic</a> in 2012,
+  MaterialX has been a key technology in their feature films and real-time experiences since
+  <em>Star Wars: The Force Awakens</em> and <em>Millennium Falcon: Smugglers Run</em>.
+  The project was released as open source in 2017, with companies including Sony Pictures Imageworks,
+  Pixar, Autodesk, Adobe, and SideFX contributing to its ongoing development.
+  In 2021, MaterialX became the seventh hosted project of the
+  <a href="https://www.aswf.io/">Academy Software Foundation</a>.
+</p>
+
+<p>
+  MaterialX addresses the need for a common, open standard to represent the data values and
+  relationships required to describe the look of a computer graphics model, including shading networks,
+  patterns and texturing, complex nested materials and geometric assignments.
+  To further encourage interchangeable CG look setups, MaterialX also defines a large set of standard
+  shading and processing nodes with a precise mechanism for functional extensibility.
+</p>
+
+<p>The MaterialX library, now at release v{{ materialx.version }}, is an <a href="https://github.com/AcademySoftwareFoundation/MaterialX">Open Source project</a> released under an <a href="https://github.com/AcademySoftwareFoundation/MaterialX/blob/main/LICENSE">Apache License Version 2.0</a>.</p>
+
+<section id="Announcements">
+  <h2>Announcements</h2>
+  <div>
+    <p>
+{%- for item in announcements %}
+      <em>{{ item.date | displayDate }}:</em>
+  {%- if item.version %}
+    {%- set release %}<a href="https://github.com/AcademySoftwareFoundation/MaterialX/releases/tag/v{{ item.version }}">MaterialX Version {{ item.version }} release page</a>{% endset %}
+    {%- if loop.first %}
+      <br><strong>MaterialX Library v{{ item.version }} has been released</strong>.
+      {{ item.summary | safe }}
+      Please see the {{ release | safe }} on the MaterialX GitHub for further details,
+      and visit the <a href="https://github.com/AcademySoftwareFoundation/MaterialX">MaterialX GitHub repository</a>
+      to download the latest library source code, documentation and examples.
+    {%- else %}
+      MaterialX Library v{{ item.version }} has been released.
+      {{ item.summary | safe }}
+      Please see the {{ release | safe }} on the MaterialX GitHub for further details.
+    {%- endif %}
+  {%- else %}
+      {{ item.text | safe }}
+  {%- endif %}
+  {%- if not loop.last %}
+      <br><br>
+  {%- endif %}
+{%- endfor %}
+    </p>
+  </div>
+</section>
+
+<section id="Events">
+  <h2>Events</h2>
+  <div>
+    <p>
+{%- for item in events %}
+      <em>{{ item.date | displayDate }} - </em>
+      <a href="{{ item.host_url }}">{{ item.host }}</a>
+      {{ item.session }}
+      <br>
+      <strong>{{ item.title }}</strong>{% if item.talk %},
+      "{{ item.talk }}"{% endif %}
+  {%- if item.slides %}
+      <br>
+      (<a href="{{ item.slides }}">Slide Deck PDF</a>)
+  {%- endif %}
+  {%- if item.video %}
+      &nbsp;
+      (<a href="{{ item.video }}">Presentation Video</a>)
+  {%- endif %}
+  {%- if not loop.last %}
+      <br><br>
+  {%- endif %}
+{%- endfor %}
+    </p>
+  </div>
+</section>

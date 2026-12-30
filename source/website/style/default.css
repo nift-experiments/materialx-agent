@@ -1,0 +1,493 @@
+/*
+Copyright Contributors to the MaterialX Project
+SPDX-License-Identifier: Apache-2.0
+*/
+
+:root {
+  --color-primary: #ffcc03;
+  --color-background: #000;
+  --color-page: #2c2c2c;
+  --color-sidebar: #272727;
+  --color-content: #efefef;
+  --color-text: #333;
+  --color-text-light: #ccc;
+  --color-text-muted: #9a9a9a;
+  --color-border: #666;
+  --color-border-light: #ccc;
+  --color-link-hover: #cc9900;
+
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-heading: futura, sans-serif;
+
+  --sidebar-width: 245px;
+  --page-width: 944px;
+}
+
+/* Page structure */
+
+html {
+  background: var(--color-background);
+}
+
+body {
+  display: flow-root;
+  margin: 0;
+  background: var(--color-background) url("../images/materialxbg.png");
+  font-family: var(--font-body);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  width: var(--page-width);
+  margin: 10px 0 0 270px;
+  padding-bottom: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  background: var(--color-page);
+  color: var(--color-text-light);
+}
+
+.page-title {
+  margin: 35px 0 10px;
+  padding: 0 25px;
+  font: 100 38px/40px var(--font-heading);
+}
+
+.page > hr {
+  height: 1px;
+  margin: 15px 25px;
+  border: 0;
+  background: var(--color-border);
+}
+
+/* Site navigation */
+
+.sidebar {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  box-sizing: border-box;
+  width: calc(var(--sidebar-width) + 2px);
+  padding: 14px 0 0 15px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 15px;
+  background: var(--color-sidebar);
+  color: var(--color-text-muted);
+  font: 12px futura-pt, sans-serif;
+}
+
+.sidebar a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sidebar .logo {
+  padding-bottom: 3px;
+}
+
+.sidebar img {
+  display: block;
+}
+
+.sidebar ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.sidebar nav > ul {
+  margin: 12px 0;
+}
+
+.sidebar nav > ul > li + li {
+  margin-top: 12px;
+}
+
+.sidebar .site-links,
+.menu-button {
+  display: none;
+}
+
+.menu-button {
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  background: none;
+  color: var(--color-text-light);
+  font: 14px var(--font-heading);
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.menu-button[aria-expanded="true"] {
+  border-color: var(--color-border-light);
+  color: #fff;
+}
+
+/* Site header */
+
+.site-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  margin: 0;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--color-border);
+  list-style: none;
+}
+
+.site-links li {
+  margin: 8px 15px;
+  font-size: 14px;
+  line-height: 15px;
+}
+
+.site-links a {
+  color: var(--color-text-muted);
+  font-family: var(--font-heading);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.site-links a:hover {
+  color: #fff;
+}
+
+.site-links a:active {
+  color: var(--color-primary);
+}
+
+.site-links a.button {
+  padding: 6px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  background: linear-gradient(to bottom, #204d79, #003260);
+  box-shadow: 0 1px 0 #3471aa inset;
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-weight: bold;
+  text-shadow: 0 1px 0 #000;
+  text-transform: uppercase;
+}
+
+.site-links a.button:hover {
+  background: linear-gradient(to bottom, #275d8e, #003d72);
+}
+
+.site-links a.button:active {
+  background: linear-gradient(to bottom, #002345, #204d79);
+  box-shadow: 0 1px 0 #444;
+  color: #fff;
+}
+
+.site-links li.icon {
+  margin: 0;
+}
+
+.site-links li.icon a {
+  display: block;
+  padding: 6px 6px 6px 5px;
+}
+
+/* Page content */
+
+.content {
+  margin: 0 23px 25px 25px;
+  padding: 30px 50px;
+  background: var(--color-content);
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.content h2,
+.content h3 {
+  font-family: var(--font-heading);
+}
+
+.content h2 {
+  margin: 0.83em 0 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border-light);
+  font-size: 26px;
+  font-weight: normal;
+}
+
+.content h3 {
+  margin: 20px 0 0;
+  font-size: 20px;
+  line-height: 23px;
+}
+
+.content p {
+  margin: 5px 0 15px 15px;
+  line-height: 18px;
+}
+
+.content ul ul {
+  margin: 0;
+}
+
+.content li {
+  margin: 5px 0;
+  padding-left: 6px;
+  line-height: 15px;
+  list-style-type: disc;
+}
+
+.content a {
+  color: inherit;
+}
+
+.content a:hover {
+  color: var(--color-link-hover);
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.content figure {
+  margin: 0;
+}
+
+.content figure img {
+  display: block;
+  width: 100%;
+}
+
+.content figcaption {
+  margin-top: 3px;
+  font-size: 10px;
+  text-align: right;
+}
+
+/* Contributor lists */
+
+.content li.group {
+  font-size: 15px;
+}
+
+.content li.group li {
+  font-size: 13px;
+}
+
+.credits {
+  margin: 1em 0 15px 15px;
+  column-count: 3;
+}
+
+.content .credits p {
+  margin: 0;
+}
+
+/* Site footer */
+
+.site-footer {
+  box-sizing: border-box;
+  width: calc(var(--page-width) + 2px);
+  margin: 43px 0 0 270px;
+  padding-bottom: 9px;
+  font: 9px Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+.site-footer a {
+  color: var(--color-border);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #fff;
+}
+
+.site-footer span {
+  margin: 0 15px;
+  color: var(--color-border);
+}
+
+/* Short windows: the navigation scrolls when it does not fit. */
+
+@media (max-height: 720px) {
+  .sidebar {
+    max-height: calc(100vh - 20px);
+    overflow-y: auto;
+  }
+}
+
+/* Narrow windows: the page fills the space beside the navigation. */
+
+@media (max-width: 1235px) {
+  .page,
+  .site-footer {
+    width: auto;
+    margin-right: 10px;
+  }
+}
+
+/* Small screens: the navigation becomes a menu above the page, which
+   includes the links of the site header. */
+
+@media (max-width: 800px) {
+  .sidebar {
+    position: static;
+    width: auto;
+    max-height: none;
+    margin: 10px 10px 0;
+    padding: 8px 15px;
+  }
+
+  .sidebar nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .sidebar .logo {
+    padding: 0;
+  }
+
+  .sidebar .logo img {
+    width: 70px;
+    height: auto;
+  }
+
+  .menu-button:not([hidden]) {
+    display: flex;
+  }
+
+  .sidebar nav > ul {
+    flex-basis: 100%;
+    margin: 8px 0 0;
+    padding: 8px 0 0;
+    border-top: 1px solid var(--color-border);
+    list-style: none;
+  }
+
+  .menu-button[aria-expanded="false"] ~ ul {
+    display: none;
+  }
+
+  .sidebar nav > ul > li + li {
+    margin-top: 0;
+  }
+
+  .sidebar nav > ul > li > a {
+    display: block;
+    padding: 10px 0;
+    color: var(--color-text-light);
+    font-size: 16px;
+  }
+
+  .sidebar ul ul {
+    margin-bottom: 8px;
+    padding-left: 15px;
+    border-left: 1px solid var(--color-border);
+    list-style: none;
+  }
+
+  .sidebar ul ul a {
+    display: block;
+    padding: 7px 0;
+    font-size: 14px;
+  }
+
+  .sidebar .site-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 8px 0 0;
+    border-bottom: 0;
+  }
+
+  .sidebar .site-links li {
+    margin: 0 20px 0 0;
+  }
+
+  .sidebar .site-links li > a {
+    font-size: 14px;
+  }
+
+  .sidebar .site-links li.icon a {
+    padding: 10px 0;
+  }
+
+  .site-header {
+    display: none;
+  }
+
+  .page {
+    margin-left: 10px;
+    padding-bottom: 0;
+    overflow: hidden;
+  }
+
+  .page-title {
+    margin-top: 20px;
+    padding: 0 16px;
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  .page > hr {
+    margin: 10px 16px 15px;
+  }
+
+  .content {
+    margin: 0;
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .content h2 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .content p {
+    margin-left: 0;
+    line-height: 1.5;
+  }
+
+  .content ul {
+    padding-left: 22px;
+  }
+
+  .content li {
+    margin: 10px 0;
+    padding-left: 2px;
+    line-height: 1.35;
+  }
+
+  .content figcaption {
+    margin-top: 4px;
+    font-size: 11px;
+  }
+
+  .content li.group {
+    font-size: 17px;
+  }
+
+  .content li.group li {
+    font-size: 16px;
+  }
+
+  .credits {
+    margin-left: 0;
+    columns: 150px 2;
+  }
+
+  .site-footer {
+    margin: 20px 0 0;
+    padding: 0 10px 9px;
+    line-height: 2;
+  }
+
+  .site-footer span {
+    margin: 0 6px;
+  }
+}
