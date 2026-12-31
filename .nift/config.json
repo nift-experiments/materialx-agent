@@ -12,12 +12,13 @@
   },
   "tasks": {
     "publish": {
-      "command": "/data/venvs/usd/bin/python scripts/publish.py --website-src source/website --docs-root source/MaterialX/documents --api-json source/api --assets-src source/website --nift /root/nift425/nift",
+      "command": "/data/venvs/usd/bin/python scripts/publish.py --website-src source/website --docs-root source/MaterialX/documents --api-json source/api --assets-src /data/upstream/materialx-website/assets --nift nift",
       "inputs": [
         "scripts/*.py",
         "source/**",
         "templates/**",
-        "verification/task-cache-schema.json"
+        "verification/task-cache-schema.json",
+        ".task-inputs.json"
       ],
       "outputs": [
         "public/**",
@@ -34,7 +35,15 @@
       "description": "MaterialX publication from local website, docs and API JSON sources.",
       "env": {
         "PYTHONDONTWRITEBYTECODE": "1"
-      }
+      },
+      "dependsOn": [
+        "stage-external-inputs"
+      ]
+    },
+    "stage-external-inputs": {
+      "command": "/data/venvs/usd/bin/python scripts/stage_task_inputs.py",
+      "cache": false,
+      "description": "Fingerprint pinned external MaterialX website PDF assets into a project-local manifest."
     }
   }
 }
