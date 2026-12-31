@@ -25,7 +25,11 @@ def main():
     s=s.replace('${DOXYGEN_INPUT_STR}',' '.join(inputs)).replace('${DOXYGEN_OUTPUT_DIR}',str(work)).replace('${DOXYGEN_HTML_OUTPUT_DIR}','html')
     s=s.replace('${MATERIALX_MAJOR_VERSION}','1').replace('${MATERIALX_MINOR_VERSION}','39').replace('${MATERIALX_BUILD_VERSION}','6').replace('${PROJECT_SOURCE_DIR}',str(root))
     s=re.sub(r'(?m)^(PROJECT_LOGO|HTML_EXTRA_STYLESHEET)\s*=.*$',r'\1 =',s)
-    s=s.replace('GENERATE_HTML = YES','GENERATE_HTML = NO').replace('HAVE_DOT = YES','HAVE_DOT = NO')
+    s=re.sub(r'(?m)^GENERATE_HTML\s*=.*$','GENERATE_HTML = NO',s)
+    if not re.search(r'(?m)^GENERATE_HTML\s*=',s): s+='\nGENERATE_HTML = NO\n'
+    s=re.sub(r'(?m)^HAVE_DOT\s*=.*$','HAVE_DOT = NO',s)
+    if not re.search(r'(?m)^HAVE_DOT\s*=',s): s+='\nHAVE_DOT = NO\n'
+    s=re.sub(r'(?m)^GENERATE_XML\s*=.*$','GENERATE_XML = YES',s)
     cfg=work/'Doxyfile'; cfg.write_text(s)
     d0=time.perf_counter(); subprocess.run(['doxygen',str(cfg)],cwd=str(root),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True); dx=time.perf_counter()-d0
     e0=time.perf_counter(); subprocess.run([sys.executable,a.extractor,'--xml',str(work/'doxygen_xml'),'--out',a.out_api,'--source-url',a.source_url],check=True); ex=time.perf_counter()-e0

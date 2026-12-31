@@ -9,5 +9,32 @@
     "incremental-mode": "hybrid",
     "minify-exts": [],
     "optional-content": true
+  },
+  "tasks": {
+    "publish": {
+      "command": "/data/venvs/usd/bin/python scripts/publish.py --website-src source/website --docs-root source/MaterialX/documents --api-json source/api --assets-src source/website --nift /root/nift425/nift",
+      "inputs": [
+        "scripts/*.py",
+        "source/**",
+        "templates/**",
+        "verification/task-cache-schema.json"
+      ],
+      "outputs": [
+        "public/**",
+        "generated/**"
+      ],
+      "cache": true,
+      "toolchain": [
+        "/data/venvs/usd/bin/python --version"
+      ],
+      "resources": {
+        "cpu": 2,
+        "memoryMb": 1024
+      },
+      "description": "MaterialX publication from local website, docs and API JSON sources.",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
   }
 }
