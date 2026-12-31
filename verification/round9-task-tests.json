@@ -1,0 +1,63 @@
+{
+  "first_run": {
+    "rc": 0,
+    "status": "executed",
+    "wall_ms": 3990.2,
+    "artifacts": 0
+  },
+  "unchanged": {
+    "rc": 0,
+    "status": "up-to-date",
+    "wall_ms": 320.3,
+    "output_equal": true
+  },
+  "deleted_output_restore": {
+    "rc": 0,
+    "status": "cache-hit",
+    "wall_ms": 1059.8,
+    "restored": true,
+    "output_equal": true,
+    "artifacts_restored": 769
+  },
+  "cache_restore_after_state_loss": {
+    "rc": 0,
+    "status": "cache-hit",
+    "wall_ms": 1045.4,
+    "output_equal": true,
+    "artifacts_restored": 769
+  },
+  "local_input_change_revert": {
+    "changed_status": "executed",
+    "changed_ms": 1578.9,
+    "revert_status": "cache-hit",
+    "revert_ms": 1085.0,
+    "output_equal_after_revert": true,
+    "preserved_mtime": true
+  },
+  "cache_corruption": {
+    "verify_rc": 1,
+    "verify_problem": true,
+    "restore_rc": 0,
+    "status": "executed",
+    "reasons": [
+      {
+        "type": "first-run"
+      },
+      {
+        "type": "cache-corrupt",
+        "message": "cached artifact failed integrity verification (generated/routes/docs/api/MaterialXRenderGlsl_2Export_8h.json)"
+      }
+    ],
+    "recovered_output_equal": true,
+    "verify_sample": "{'ok': False, 'checked_entries': 2, 'checked_objects': 1538, 'problems': ['09c1159aa362d8838a7230402b15fa7e89702159c83b32cd31080d6d8dd6eb42: cached artifact failed integrity verification: 00761e79df7b1ec73b012bb86eff4369190710aca2b11139c93982e5721c2ea0', '6b04783ee66d1caad51572c2e820429d8902a9cc703d199b63be4799bb8452dc: cached artifact failed integrity verification: 00761e79df7b1ec73b012bb86eff4369190710aca2b11139c93982e5721c2ea0']}"
+  },
+  "shared_relocated_worktree": {
+    "first_rc": 0,
+    "first_status": "executed",
+    "second_rc": 0,
+    "second_status": "cache-hit",
+    "second_ms": 1066.8,
+    "artifact_restored": 769,
+    "output_equal": true
+  }
+}
